@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mimesi — Rassegna Stampa e Media Monitoring",
+  "description": "Configura la tua rassegna stampa personalizzata in 3 passaggi e visualizza un estratto dimostrativo del servizio di media monitoring Mimesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
